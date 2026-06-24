@@ -1,0 +1,49 @@
+{% load static %}
+<nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+     x-data="{ scrolled: false, menuOpen: false }"
+     @scroll.window="scrolled = window.scrollY > 50"
+     :class="scrolled ? 'bg-black/90 backdrop-blur-md border-b border-border py-4' : 'py-6'">
+
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
+
+    <!-- Logo complet -->
+    <a href="{% url 'home' %}" class="group" aria-label="Magik Factory Studio">
+      <img src="{% static 'img/logo-white.png' %}" alt="Magik Factory Studio"
+           class="h-12 md:h-14 w-auto group-hover:scale-105 transition-transform duration-300 drop-shadow-[0_0_12px_rgba(100,63,167,0.4)]">
+    </a>
+
+    <!-- Menu desktop -->
+    <ul class="hidden md:flex items-center gap-8">
+      <li><a href="{% url 'home' %}"      class="font-mono text-sm text-light/60 hover:text-white transition-colors">Accueil</a></li>
+      <li><a href="{% url 'about' %}"     class="font-mono text-sm text-light/60 hover:text-white transition-colors">À propos</a></li>
+      <li><a href="{% url 'services' %}"  class="font-mono text-sm text-light/60 hover:text-white transition-colors">Services</a></li>
+      <li><a href="{% url 'portfolio' %}" class="font-mono text-sm text-light/60 hover:text-white transition-colors">Portfolio</a></li>
+      <li><a href="{% url 'faq' %}"       class="font-mono text-sm text-light/60 hover:text-white transition-colors">FAQ</a></li>
+    </ul>
+
+    <div class="flex items-center gap-4">
+      <a href="{% url 'contact' %}"
+         class="hidden md:inline-flex px-6 py-2.5 bg-primary text-white font-semibold font-mono text-sm rounded-full hover:bg-accent transition-all duration-300">
+        Démarrer un projet
+      </a>
+
+      <button @click="menuOpen = !menuOpen" aria-label="Menu" class="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5">
+        <span :class="menuOpen ? 'rotate-45 translate-y-2' : ''" class="w-6 h-0.5 bg-white transition-all duration-300"></span>
+        <span :class="menuOpen ? 'opacity-0' : ''" class="w-6 h-0.5 bg-white transition-all duration-300"></span>
+        <span :class="menuOpen ? '-rotate-45 -translate-y-2' : ''" class="w-6 h-0.5 bg-white transition-all duration-300"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Menu mobile -->
+  <div x-show="menuOpen" x-transition x-cloak class="md:hidden bg-black/95 border-t border-border px-6 py-8">
+    <ul class="space-y-6">
+      <li><a href="{% url 'home' %}"      class="block font-sora font-bold text-2xl hover:text-primary transition-colors" @click="menuOpen = false">Accueil</a></li>
+      <li><a href="{% url 'about' %}"     class="block font-sora font-bold text-2xl hover:text-primary transition-colors" @click="menuOpen = false">À propos</a></li>
+      <li><a href="{% url 'services' %}"  class="block font-sora font-bold text-2xl hover:text-primary transition-colors" @click="menuOpen = false">Services</a></li>
+      <li><a href="{% url 'portfolio' %}" class="block font-sora font-bold text-2xl hover:text-primary transition-colors" @click="menuOpen = false">Portfolio</a></li>
+      <li><a href="{% url 'faq' %}"       class="block font-sora font-bold text-2xl hover:text-primary transition-colors" @click="menuOpen = false">FAQ</a></li>
+      <li><a href="{% url 'contact' %}"   class="block font-sora font-bold text-2xl text-primary" @click="menuOpen = false">Démarrer un projet →</a></li>
+    </ul>
+  </div>
+</nav>

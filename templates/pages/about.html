@@ -1,0 +1,118 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}À propos — Justin Dagba | Magik Factory Studio{% endblock %}
+
+{% block content %}
+<!-- Hero À propos -->
+<section class="pt-36 pb-16 px-6 relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-96 h-96 bg-primary/15 rounded-full blur-[130px] pointer-events-none"></div>
+  <div class="max-w-6xl mx-auto relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div data-aos="fade-right">
+        <span class="text-primary font-mono text-sm tracking-widest uppercase">Qui suis-je</span>
+        <h1 class="font-sora font-extrabold text-4xl md:text-6xl mt-2 mb-6">Justin Dagba<br><span class="text-primary">The Magik Finger</span></h1>
+        <p class="text-light/70 font-connect text-lg leading-relaxed mb-6">
+          Creative Strategist, graphiste, content creator et community manager. Depuis plus de 5 ans,
+          je transforme les idées des marques, entrepreneurs et créateurs en identités visuelles fortes et mémorables.
+        </p>
+        <p class="text-light/60 font-connect leading-relaxed mb-8">
+          Mon approche allie stratégie et créativité : un visuel n'est pas qu'esthétique, il doit servir un objectif.
+          Du logo au montage vidéo, je couvre toute la chaîne de la communication visuelle.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="{% url 'contact' %}" class="px-7 py-3.5 bg-primary hover:bg-accent text-white font-semibold rounded-full transition-all duration-300">Travailler avec moi</a>
+          <a href="{{ CV_LINK }}" target="_blank" rel="noopener" class="px-7 py-3.5 border border-primary/50 text-primary hover:bg-primary/10 rounded-full transition-all duration-300 font-semibold">Voir mon CV →</a>
+        </div>
+      </div>
+
+      <div data-aos="fade-left" class="relative flex justify-center lg:justify-end">
+        <div class="relative max-w-sm">
+          <div class="absolute -inset-4 bg-primary/20 rounded-[2.5rem] blur-3xl"></div>
+          <div class="absolute -inset-1 bg-gradient-to-br from-primary via-accent to-secondary rounded-[2rem] opacity-50"></div>
+          <img src="{% static 'img/justin-about.jpg' %}" alt="Justin Dagba — The Magik Finger"
+               class="relative w-full rounded-[1.9rem] object-cover shadow-2xl">
+          <div class="absolute -bottom-4 -right-4 bg-black/80 backdrop-blur border border-primary/40 rounded-2xl px-5 py-3 shadow-xl">
+            <div class="font-mono text-primary text-xs">+5 ans · 200+ projets</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="py-16 px-6 border-t border-border">
+  <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-5 gap-8 text-center">
+    {% for stat in stats %}
+    <div data-aos="fade-up" data-aos-delay="{{ forloop.counter0 }}00">
+      <div class="font-mono font-bold text-4xl md:text-5xl text-primary counter" data-target="{{ stat.value }}">0</div>
+      <div class="text-light/50 text-sm mt-2 font-connect">{{ stat.label }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- Atouts -->
+<section class="py-24 px-6 bg-surface">
+  <div class="max-w-6xl mx-auto">
+    <div class="mb-16" data-aos="fade-right">
+      <span class="text-primary font-mono text-sm tracking-widest uppercase">Pourquoi moi</span>
+      <h2 class="font-sora font-extrabold text-4xl md:text-5xl mt-2">Mes atouts</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {% for s in strengths %}
+      <div class="p-8 rounded-2xl border border-border bg-black hover:border-primary/50 transition-all duration-500" data-aos="fade-up" data-aos-delay="{{ forloop.counter0 }}00">
+        <h3 class="font-sora font-bold text-xl mb-3 text-primary">{{ s.title }}</h3>
+        <p class="text-light/60 font-connect leading-relaxed">{{ s.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Outils -->
+<section class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="mb-12" data-aos="fade-right">
+      <span class="text-primary font-mono text-sm tracking-widest uppercase">Mon arsenal</span>
+      <h2 class="font-sora font-extrabold text-4xl md:text-5xl mt-2">Outils &amp; logiciels</h2>
+    </div>
+    <div class="flex flex-wrap gap-4">
+      {% for tool in tools %}
+      <span class="px-6 py-3 rounded-full border border-border bg-surface font-mono text-sm text-light/70 hover:border-primary hover:text-primary transition-all" data-aos="zoom-in" data-aos-delay="{{ forloop.counter0 }}50">{{ tool }}</span>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Processus -->
+<section class="py-24 px-6 bg-surface">
+  <div class="max-w-6xl mx-auto">
+    <div class="mb-16 text-center" data-aos="fade-up">
+      <span class="text-primary font-mono text-sm tracking-widest uppercase">Comment je travaille</span>
+      <h2 class="font-sora font-extrabold text-4xl md:text-6xl mt-2">Mon Processus</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative">
+      <div class="hidden md:block absolute top-10 left-[10%] right-[10%] h-px bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+      {% for step in process_steps %}
+      <div class="flex flex-col items-center text-center" data-aos="fade-up" data-aos-delay="{{ forloop.counter0 }}50">
+        <div class="relative w-20 h-20 rounded-full border-2 border-primary bg-black flex items-center justify-center mb-6 z-10">
+          <span class="font-mono font-bold text-2xl text-primary">{{ forloop.counter }}</span>
+        </div>
+        <h3 class="font-sora font-bold text-lg mb-2">{{ step.title }}</h3>
+        <p class="text-light/60 text-sm font-connect">{{ step.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-28 px-6 text-center">
+  <div class="max-w-3xl mx-auto" data-aos="fade-up">
+    <h2 class="font-sora font-extrabold text-4xl md:text-5xl mb-6">Une idée en tête ?</h2>
+    <p class="text-light/60 font-connect text-lg mb-10">Discutons-en. Le premier échange est toujours gratuit.</p>
+    <a href="{% url 'contact' %}" class="inline-flex items-center gap-3 px-9 py-4 bg-primary text-white font-sora font-bold rounded-full hover:bg-accent transition-all duration-300 hover:shadow-[0_0_40px_rgba(100,63,167,0.5)]">Démarrer un projet ✦</a>
+  </div>
+</section>
+{% endblock %}

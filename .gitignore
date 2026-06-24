@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+/staticfiles/
+.venv/
+venv/
+.DS_Store
+
+# media : on suit les images de contenu (projets, témoignages, partenaires)
+# mais pas les uploads d'utilisateurs futurs si besoin.
+# (gardé suivi pour permettre le déploiement sans re-import)

@@ -1,0 +1,2008 @@
+[
+{
+  "model": "core.service",
+  "pk": 1,
+  "fields": {
+    "title": "Branding & Identité visuelle",
+    "description": "Logos, chartes graphiques et univers de marque qui marquent les esprits.",
+    "icon": "◆",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 2,
+  "fields": {
+    "title": "Création de Logos",
+    "description": "Des logos uniques, mémorables et adaptés à tous les supports.",
+    "icon": "✎",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 3,
+  "fields": {
+    "title": "Social Media Flyers",
+    "description": "Des visuels percutants pensés pour engager sur Instagram, Facebook et au-delà.",
+    "icon": "✦",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 4,
+  "fields": {
+    "title": "Events Flyers",
+    "description": "Affiches et flyers d'événements qui donnent envie d'y être.",
+    "icon": "◈",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 5,
+  "fields": {
+    "title": "Corporate Flyers",
+    "description": "Une communication professionnelle, claire et élégante pour votre entreprise.",
+    "icon": "▲",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 6,
+  "fields": {
+    "title": "Covers Musique",
+    "description": "Pochettes d'albums et covers qui habillent votre son.",
+    "icon": "♪",
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 7,
+  "fields": {
+    "title": "Formation & Masterclass",
+    "description": "J'enseigne le design et la création de contenu aux futurs créatifs.",
+    "icon": "✸",
+    "order": 7,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 8,
+  "fields": {
+    "title": "Community Management",
+    "description": "Stratégie de contenu et gestion de communauté pour faire grandir votre marque.",
+    "icon": "✺",
+    "order": 8,
+    "is_active": true
+  }
+},
+{
+  "model": "core.stat",
+  "pk": 1,
+  "fields": {
+    "label": "Projets réalisés",
+    "value": 200,
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "core.stat",
+  "pk": 2,
+  "fields": {
+    "label": "Années d'expérience",
+    "value": 5,
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "core.stat",
+  "pk": 3,
+  "fields": {
+    "label": "Clients satisfaits",
+    "value": 100,
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "core.stat",
+  "pk": 4,
+  "fields": {
+    "label": "Étudiants formés",
+    "value": 50,
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "core.stat",
+  "pk": 5,
+  "fields": {
+    "label": "Projets pilotés",
+    "value": 20,
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "core.faq",
+  "pk": 1,
+  "fields": {
+    "question": "Quels types de projets réalisez-vous ?",
+    "answer": "Je couvre l'ensemble de la chaîne visuelle : branding, logos, flyers (social media, événements, corporate), covers musicales, et formation. Si votre projet touche à l'identité visuelle, je peux vous accompagner.",
+    "order": 1
+  }
+},
+{
+  "model": "core.faq",
+  "pk": 2,
+  "fields": {
+    "question": "Quels sont vos délais de livraison ?",
+    "answer": "Cela dépend de la complexité du projet. Un logo prend généralement 3 à 5 jours, une charte graphique complète 1 à 2 semaines. Je vous communique toujours un délai précis avant de démarrer.",
+    "order": 2
+  }
+},
+{
+  "model": "core.faq",
+  "pk": 3,
+  "fields": {
+    "question": "Comment se déroule la collaboration ?",
+    "answer": "On commence par un échange pour cerner votre vision, puis je propose une direction créative, je conçois, on affine ensemble, et je livre les fichiers finaux prêts à l'emploi.",
+    "order": 3
+  }
+},
+{
+  "model": "core.faq",
+  "pk": 4,
+  "fields": {
+    "question": "Combien coûte une prestation ?",
+    "answer": "Chaque projet est unique. Contactez-moi avec votre brief et je vous établis un devis personnalisé, transparent et sans engagement.",
+    "order": 4
+  }
+},
+{
+  "model": "core.faq",
+  "pk": 5,
+  "fields": {
+    "question": "Proposez-vous des formations ?",
+    "answer": "Oui ! J'anime des masterclass et formations en design graphique et création de contenu. Plus de 50 étudiants formés à ce jour.",
+    "order": 5
+  }
+},
+{
+  "model": "core.faq",
+  "pk": 6,
+  "fields": {
+    "question": "Dans quels formats livrez-vous les fichiers ?",
+    "answer": "Vous recevez vos fichiers dans tous les formats utiles : PNG, JPG, PDF haute résolution, et les fichiers sources (AI, PSD) selon la prestation.",
+    "order": 6
+  }
+},
+{
+  "model": "core.project",
+  "pk": 1,
+  "fields": {
+    "title": "Branding 01",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_145444_ox2RFSz.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": true,
+    "order": 1,
+    "created_at": "2026-06-23T23:43:08.886Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 2,
+  "fields": {
+    "title": "Branding 02",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_151333.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:43:09.593Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 3,
+  "fields": {
+    "title": "Branding 03",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_152729.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:43:10.182Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 4,
+  "fields": {
+    "title": "Branding 04",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_153603.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:43:11.332Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 5,
+  "fields": {
+    "title": "Branding 05",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_154646.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:43:12.155Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 6,
+  "fields": {
+    "title": "Branding 06",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_155704.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:43:13.109Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 7,
+  "fields": {
+    "title": "Branding 07",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_161450.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:43:14.093Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 8,
+  "fields": {
+    "title": "Branding 08",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_163335.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:43:14.885Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 9,
+  "fields": {
+    "title": "Branding 09",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_163912.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:43:15.991Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 10,
+  "fields": {
+    "title": "Branding 10",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_164054.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 10,
+    "created_at": "2026-06-23T23:43:16.650Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 11,
+  "fields": {
+    "title": "Branding 11",
+    "category": "branding",
+    "description": "",
+    "image": "projects/branding-20250512_164625.jpg",
+    "width": 1400,
+    "height": 855,
+    "is_featured": false,
+    "order": 11,
+    "created_at": "2026-06-23T23:43:17.442Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 12,
+  "fields": {
+    "title": "Logos 01",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-11792e99.jpg",
+    "width": 359,
+    "height": 330,
+    "is_featured": true,
+    "order": 1,
+    "created_at": "2026-06-23T23:43:17.570Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 13,
+  "fields": {
+    "title": "Logos 02",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-1abf8084.jpg",
+    "width": 342,
+    "height": 330,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:43:17.629Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 14,
+  "fields": {
+    "title": "Logos 03",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20230617_215937.jpg",
+    "width": 1400,
+    "height": 990,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:43:18.305Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 15,
+  "fields": {
+    "title": "Logos 04",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20230628_232636.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:43:20.566Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 16,
+  "fields": {
+    "title": "Logos 05",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20240108_150822.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:43:21.815Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 17,
+  "fields": {
+    "title": "Logos 06",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20240310_201743.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:43:22.638Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 18,
+  "fields": {
+    "title": "Logos 07",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20240514_192650.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:43:23.716Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 19,
+  "fields": {
+    "title": "Logos 08",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20241007_201735.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:43:24.802Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 20,
+  "fields": {
+    "title": "Logos 09",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20250313_182325.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:43:26.097Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 21,
+  "fields": {
+    "title": "Logos 10",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20250512_143434.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 10,
+    "created_at": "2026-06-23T23:43:29.108Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 22,
+  "fields": {
+    "title": "Logos 11",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-20260208_195346.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 11,
+    "created_at": "2026-06-23T23:43:30.096Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 23,
+  "fields": {
+    "title": "Logos 12",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-3bfc7366.jpg",
+    "width": 332,
+    "height": 330,
+    "is_featured": false,
+    "order": 12,
+    "created_at": "2026-06-23T23:43:30.159Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 24,
+  "fields": {
+    "title": "Logos 13",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-5cd63ee7.jpg",
+    "width": 331,
+    "height": 330,
+    "is_featured": false,
+    "order": 13,
+    "created_at": "2026-06-23T23:43:30.270Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 25,
+  "fields": {
+    "title": "Logos 14",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-riso-sweet-proposition-1.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 14,
+    "created_at": "2026-06-23T23:43:31.439Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 26,
+  "fields": {
+    "title": "Logos 15",
+    "category": "logo",
+    "description": "",
+    "image": "projects/logo-logo_1.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 15,
+    "created_at": "2026-06-23T23:43:33.787Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 27,
+  "fields": {
+    "title": "Social Media 01",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20230510_125035.jpg",
+    "width": 1371,
+    "height": 1400,
+    "is_featured": true,
+    "order": 1,
+    "created_at": "2026-06-23T23:43:36.838Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 28,
+  "fields": {
+    "title": "Social Media 02",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20231028_235806.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:43:39.980Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 29,
+  "fields": {
+    "title": "Social Media 03",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20240522_131158.jpg",
+    "width": 1140,
+    "height": 1400,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:43:42.331Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 30,
+  "fields": {
+    "title": "Social Media 04",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20240603_144015.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:43:44.624Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 31,
+  "fields": {
+    "title": "Social Media 05",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20240801_104937.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:43:48.312Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 32,
+  "fields": {
+    "title": "Social Media 06",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20241108_195612.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:43:49.413Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 33,
+  "fields": {
+    "title": "Social Media 07",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20241231_193135.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:43:51.761Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 34,
+  "fields": {
+    "title": "Social Media 08",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20250721_080301.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:43:52.981Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 35,
+  "fields": {
+    "title": "Social Media 09",
+    "category": "social",
+    "description": "",
+    "image": "projects/social-20250826_170935.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:43:54.372Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 36,
+  "fields": {
+    "title": "Events 01",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20231221_121920.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": true,
+    "order": 1,
+    "created_at": "2026-06-23T23:43:56.008Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 37,
+  "fields": {
+    "title": "Events 02",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20240420_202916.jpg",
+    "width": 987,
+    "height": 1400,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:43:56.615Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 38,
+  "fields": {
+    "title": "Events 03",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20240620_141512.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:43:58.315Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 39,
+  "fields": {
+    "title": "Events 04",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20240701_002522.jpg",
+    "width": 985,
+    "height": 1400,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:43:59.618Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 40,
+  "fields": {
+    "title": "Events 05",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20240704_115030.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:44:00.966Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 41,
+  "fields": {
+    "title": "Events 06",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20250319_112906.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:44:02.372Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 42,
+  "fields": {
+    "title": "Events 07",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20250606_021710.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:44:05.112Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 43,
+  "fields": {
+    "title": "Events 08",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20250707_095713.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:44:07.728Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 44,
+  "fields": {
+    "title": "Events 09",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20250726_114334.jpg",
+    "width": 1050,
+    "height": 1400,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:44:09.386Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 45,
+  "fields": {
+    "title": "Events 10",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20251110_200646.jpg",
+    "width": 1172,
+    "height": 1400,
+    "is_featured": false,
+    "order": 10,
+    "created_at": "2026-06-23T23:44:10.593Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 46,
+  "fields": {
+    "title": "Events 11",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-20251217_204544.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 11,
+    "created_at": "2026-06-23T23:44:11.795Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 47,
+  "fields": {
+    "title": "Events 12",
+    "category": "event",
+    "description": "",
+    "image": "projects/event-picsart_25-07-31_11-20-19-454.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 12,
+    "created_at": "2026-06-23T23:44:12.337Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 48,
+  "fields": {
+    "title": "Coorporate Design 01",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20240104_182424.jpg",
+    "width": 1121,
+    "height": 1400,
+    "is_featured": true,
+    "order": 1,
+    "created_at": "2026-06-23T23:44:13.062Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 49,
+  "fields": {
+    "title": "Coorporate Design 02",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20241109_071421.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:44:18.629Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 50,
+  "fields": {
+    "title": "Coorporate Design 03",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20241219_231956.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:44:20.005Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 51,
+  "fields": {
+    "title": "Coorporate Design 04",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20250204_014054.jpg",
+    "width": 990,
+    "height": 1400,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:44:20.564Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 52,
+  "fields": {
+    "title": "Coorporate Design 05",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20250502_094204.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:44:21.686Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 53,
+  "fields": {
+    "title": "Coorporate Design 06",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20250908_224028.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:44:23.254Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 54,
+  "fields": {
+    "title": "Coorporate Design 07",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20250909_233043.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:44:24.847Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 55,
+  "fields": {
+    "title": "Coorporate Design 08",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20251119_145536.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:44:25.733Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 56,
+  "fields": {
+    "title": "Coorporate Design 09",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20251123_163742.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:44:26.735Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 57,
+  "fields": {
+    "title": "Coorporate Design 10",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-20251125_184828.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 10,
+    "created_at": "2026-06-23T23:44:28.675Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 58,
+  "fields": {
+    "title": "Coorporate Design 11",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-picsart_25-06-15_09-11-09-688.jpg",
+    "width": 1026,
+    "height": 1280,
+    "is_featured": false,
+    "order": 11,
+    "created_at": "2026-06-23T23:44:28.901Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 59,
+  "fields": {
+    "title": "Coorporate Design 12",
+    "category": "corporate",
+    "description": "",
+    "image": "projects/corporate-picsart_25-07-30_21-35-28-650.jpg",
+    "width": 1208,
+    "height": 1400,
+    "is_featured": false,
+    "order": 12,
+    "created_at": "2026-06-23T23:44:30.697Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 60,
+  "fields": {
+    "title": "Sortie de Musique 01",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20230320_221831.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": true,
+    "order": 1,
+    "created_at": "2026-06-23T23:44:33.124Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 61,
+  "fields": {
+    "title": "Sortie de Musique 02",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20230726_200831.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:44:35.385Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 62,
+  "fields": {
+    "title": "Sortie de Musique 03",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20230801_224817.jpg",
+    "width": 1137,
+    "height": 1400,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:44:37.475Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 63,
+  "fields": {
+    "title": "Sortie de Musique 04",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20230922_203405.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:44:40.257Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 64,
+  "fields": {
+    "title": "Sortie de Musique 05",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20231008_213117.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:44:44.074Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 65,
+  "fields": {
+    "title": "Sortie de Musique 06",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20231109_113535.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:44:47.117Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 66,
+  "fields": {
+    "title": "Sortie de Musique 07",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20231222_103055.jpg",
+    "width": 1280,
+    "height": 1280,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:44:47.617Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 67,
+  "fields": {
+    "title": "Sortie de Musique 08",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20240102_163013.jpg",
+    "width": 1280,
+    "height": 1280,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:44:48.071Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 68,
+  "fields": {
+    "title": "Sortie de Musique 09",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20240609_162910.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:44:50.912Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 69,
+  "fields": {
+    "title": "Sortie de Musique 10",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20250107_120856.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 10,
+    "created_at": "2026-06-23T23:44:52.112Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 70,
+  "fields": {
+    "title": "Sortie de Musique 11",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-20250107_190738.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 11,
+    "created_at": "2026-06-23T23:44:53.292Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 71,
+  "fields": {
+    "title": "Sortie de Musique 12",
+    "category": "music",
+    "description": "",
+    "image": "projects/music-picsart_25-09-26_18-48-01-934.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 12,
+    "created_at": "2026-06-23T23:44:54.892Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 72,
+  "fields": {
+    "title": "Formations & Masterclass 01",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-1003309674-01.jpg",
+    "width": 1389,
+    "height": 1400,
+    "is_featured": false,
+    "order": 1,
+    "created_at": "2026-06-23T23:44:57.900Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 73,
+  "fields": {
+    "title": "Formations & Masterclass 02",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-1006351912-01.jpg",
+    "width": 1000,
+    "height": 1400,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:44:58.659Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 74,
+  "fields": {
+    "title": "Formations & Masterclass 03",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-20240401_203620.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:45:01.862Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 75,
+  "fields": {
+    "title": "Formations & Masterclass 04",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-20240625_135723.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:45:03.147Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 76,
+  "fields": {
+    "title": "Formations & Masterclass 05",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-20241022_072813.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:45:05.092Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 77,
+  "fields": {
+    "title": "Formations & Masterclass 06",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-20250407_154129.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:45:08.209Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 78,
+  "fields": {
+    "title": "Formations & Masterclass 07",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-20250624_134429.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:45:09.969Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 79,
+  "fields": {
+    "title": "Formations & Masterclass 08",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-20251202_144545.jpg",
+    "width": 1112,
+    "height": 1400,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:45:11.890Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 80,
+  "fields": {
+    "title": "Formations & Masterclass 09",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-20260208_103641.jpg",
+    "width": 1120,
+    "height": 1400,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:45:13.445Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 81,
+  "fields": {
+    "title": "Formations & Masterclass 10",
+    "category": "formation",
+    "description": "",
+    "image": "projects/formation-picsart_25-06-17_14-10-28-246.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 10,
+    "created_at": "2026-06-23T23:45:14.676Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 82,
+  "fields": {
+    "title": "Divers 01",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-1003438362-01.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 1,
+    "created_at": "2026-06-23T23:45:16.021Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 83,
+  "fields": {
+    "title": "Divers 02",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20240303_220117.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 2,
+    "created_at": "2026-06-23T23:45:17.686Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 84,
+  "fields": {
+    "title": "Divers 03",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20240310_124559.jpg",
+    "width": 1080,
+    "height": 1350,
+    "is_featured": false,
+    "order": 3,
+    "created_at": "2026-06-23T23:45:17.860Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 85,
+  "fields": {
+    "title": "Divers 04",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20240710_120043.jpg",
+    "width": 1246,
+    "height": 1400,
+    "is_featured": false,
+    "order": 4,
+    "created_at": "2026-06-23T23:45:19.201Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 86,
+  "fields": {
+    "title": "Divers 05",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20240713_155719.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 5,
+    "created_at": "2026-06-23T23:45:20.115Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 87,
+  "fields": {
+    "title": "Divers 06",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20240929_192008.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 6,
+    "created_at": "2026-06-23T23:45:21.969Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 88,
+  "fields": {
+    "title": "Divers 07",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20241007_125216.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 7,
+    "created_at": "2026-06-23T23:45:22.852Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 89,
+  "fields": {
+    "title": "Divers 08",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20241124_135001.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 8,
+    "created_at": "2026-06-23T23:45:23.625Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 90,
+  "fields": {
+    "title": "Divers 09",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20241216_090122.jpg",
+    "width": 987,
+    "height": 1400,
+    "is_featured": false,
+    "order": 9,
+    "created_at": "2026-06-23T23:45:24.598Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 91,
+  "fields": {
+    "title": "Divers 10",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20250220_094253.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 10,
+    "created_at": "2026-06-23T23:45:25.659Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 92,
+  "fields": {
+    "title": "Divers 11",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20250921_174150.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 11,
+    "created_at": "2026-06-23T23:45:27.199Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 93,
+  "fields": {
+    "title": "Divers 12",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20251116_142120.jpg",
+    "width": 989,
+    "height": 1400,
+    "is_featured": false,
+    "order": 12,
+    "created_at": "2026-06-23T23:45:28.482Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 94,
+  "fields": {
+    "title": "Divers 13",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20251119_130218.jpg",
+    "width": 989,
+    "height": 1400,
+    "is_featured": false,
+    "order": 13,
+    "created_at": "2026-06-23T23:45:30.377Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 95,
+  "fields": {
+    "title": "Divers 14",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-20251222_114438.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 14,
+    "created_at": "2026-06-23T23:45:32.418Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 96,
+  "fields": {
+    "title": "Divers 15",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-bifold_a4_mockup_3.jpg",
+    "width": 1400,
+    "height": 980,
+    "is_featured": false,
+    "order": 15,
+    "created_at": "2026-06-23T23:45:33.002Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 97,
+  "fields": {
+    "title": "Divers 16",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-bifold_a4_mockup_4.jpg",
+    "width": 1400,
+    "height": 980,
+    "is_featured": false,
+    "order": 16,
+    "created_at": "2026-06-23T23:45:33.510Z"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 98,
+  "fields": {
+    "title": "Divers 17",
+    "category": "divers",
+    "description": "",
+    "image": "projects/divers-picsart_25-08-15_14-11-34-804.jpg",
+    "width": 1400,
+    "height": 1400,
+    "is_featured": false,
+    "order": 17,
+    "created_at": "2026-06-23T23:45:34.881Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 5,
+  "fields": {
+    "client_name": "IDOHOU Sandé Augustin",
+    "client_role": "Développeur Full Stack",
+    "content": "Justin est un graphiste avec qui j'ai eu un réel plaisir de collaborer. Créatif, réactif et toujours à l'écoute, il comprend rapidement les besoins et livre un travail soigné, professionnel et efficace. Je le recommande sans hésitation pour tout projet nécessitant rigueur et créativité.",
+    "avatar": "testimonials/idohou-sande-augustin.jpg",
+    "rating": 5,
+    "is_active": true,
+    "created_at": "2026-06-23T23:45:34.919Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 6,
+  "fields": {
+    "client_name": "Princélu GBÈNONVI",
+    "client_role": "Entrepreneur",
+    "content": "J'ai fait appel à Justin à plusieurs reprises, notamment pour des montages vidéo et des affiches publicitaires, et le résultat a toujours été impeccable. Au-delà de sa créativité et de sa perspicacité, il s'investit pleinement dans chaque projet et apporte des recommandations stratégiques pertinentes qui font réellement la différence.",
+    "avatar": "testimonials/princelu-gbenonvi.jpg",
+    "rating": 5,
+    "is_active": true,
+    "created_at": "2026-06-23T23:45:35.205Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 7,
+  "fields": {
+    "client_name": "Secondine Mayenne AGOSSOU",
+    "client_role": "Journaliste & CEO, Naya Produits",
+    "content": "Justin a réalisé le montage vidéo de contenus pour mon entreprise spécialisée dans la vente de farines et packs de bouillies. Il a su mettre en valeur mes produits avec créativité et professionnalisme. J'ai particulièrement apprécié sa capacité à comprendre l'univers de la marque et à le traduire visuellement. Je le recommande vivement.",
+    "avatar": "testimonials/secondine-mayenne-agossou.jpg",
+    "rating": 5,
+    "is_active": true,
+    "created_at": "2026-06-23T23:45:35.470Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 8,
+  "fields": {
+    "client_name": "Gilles ADJAÏ",
+    "client_role": "Créateur de Contenus & Spécialiste en Valorisation Digitale",
+    "content": "Justin est un créatif d'exception. Que ce soit en graphisme ou en montage vidéo, il m'a véritablement impressionné par la qualité de son travail, sa maîtrise et son sens du détail. Son approche artistique apporte une réelle valeur ajoutée aux projets.",
+    "avatar": "testimonials/gilles-adjai.jpg",
+    "rating": 5,
+    "is_active": true,
+    "created_at": "2026-06-23T23:45:35.627Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 9,
+  "fields": {
+    "client_name": "Nadjim MALADE",
+    "client_role": "Ledanko Media Inc",
+    "content": "Nous collaborons régulièrement avec Justin sur des projets de branding et de design visuel. Son sens stratégique, sa capacité d'adaptation et son respect rigoureux des délais font de lui un partenaire de confiance. Il comprend rapidement les enjeux et apporte des solutions créatives parfaitement alignées avec nos standards professionnels.",
+    "avatar": "testimonials/nadjim-malade.jpg",
+    "rating": 5,
+    "is_active": true,
+    "created_at": "2026-06-23T23:45:35.914Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 10,
+  "fields": {
+    "client_name": "Véronique KINTOSSOU",
+    "client_role": "Chef Projet Marketing & Events",
+    "content": "Dans le cadre de l'exposition du festival COTONOU BARBECUE 2025, Justin s'est distingué par son dynamisme, sa réactivité et son professionnalisme exemplaire. Son sens des responsabilités, sa ponctualité et sa loyauté font de lui un collaborateur fiable et précieux. Des qualités devenues rares dans le milieu professionnel.",
+    "avatar": "testimonials/veronique-kintossou.jpg",
+    "rating": 5,
+    "is_active": true,
+    "created_at": "2026-06-23T23:45:36.565Z"
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 11,
+  "fields": {
+    "client_name": "Mohamed Idriss Ibrahim",
+    "client_role": "Digital Manager MTN Bénin · RM Social Media Room Africa",
+    "content": "Nous avons eu le plaisir de collaborer avec Justin Dagba en tant que créateur de contenus, et son professionnalisme a été remarquable. Créatif, réactif et rigoureux, il a su traduire nos objectifs en contenus authentiques et engageants, parfaitement alignés avec notre identité de marque. Un créateur impliqué, fiable et résolument orienté résultats.",
+    "avatar": "testimonials/mohamed-idriss-ibrahim.jpg",
+    "rating": 5,
+    "is_active": true,
+    "created_at": "2026-06-23T23:45:36.995Z"
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 1,
+  "fields": {
+    "name": "1",
+    "logo": "partners/1.png",
+    "url": "",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 2,
+  "fields": {
+    "name": "1.Jpg",
+    "logo": "partners/1759325192159-1-jpg.png",
+    "url": "",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 3,
+  "fields": {
+    "name": "2",
+    "logo": "partners/2.png",
+    "url": "",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 4,
+  "fields": {
+    "name": ".Jpg",
+    "logo": "partners/20241024_231419-jpg.png",
+    "url": "",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 5,
+  "fields": {
+    "name": "Partenaire 5",
+    "logo": "partners/20250612_223809.png",
+    "url": "",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 6,
+  "fields": {
+    "name": "Partenaire 6",
+    "logo": "partners/20250908_021224.png",
+    "url": "",
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 7,
+  "fields": {
+    "name": "Partenaire 7",
+    "logo": "partners/20260606_135535.png",
+    "url": "",
+    "order": 7,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 8,
+  "fields": {
+    "name": "Img  Wa",
+    "logo": "partners/img-20260223-wa0022.png",
+    "url": "",
+    "order": 8,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 9,
+  "fields": {
+    "name": "Img  Wa",
+    "logo": "partners/img-20260606-wa0021.png",
+    "url": "",
+    "order": 9,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 10,
+  "fields": {
+    "name": "Img",
+    "logo": "partners/img_0756.png",
+    "url": "",
+    "order": 10,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 11,
+  "fields": {
+    "name": "Img",
+    "logo": "partners/img_0757.png",
+    "url": "",
+    "order": 11,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 12,
+  "fields": {
+    "name": "Img",
+    "logo": "partners/img_1119.png",
+    "url": "",
+    "order": 12,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 13,
+  "fields": {
+    "name": "Img   206",
+    "logo": "partners/img_20250820_180049_206.png",
+    "url": "",
+    "order": 13,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 14,
+  "fields": {
+    "name": "Img .Jpg",
+    "logo": "partners/img_6294-jpg.png",
+    "url": "",
+    "order": 14,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 15,
+  "fields": {
+    "name": "Img .Jpg",
+    "logo": "partners/img_8042-jpg.png",
+    "url": "",
+    "order": 15,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 16,
+  "fields": {
+    "name": "LVB",
+    "logo": "partners/logo-de-lvb.png",
+    "url": "",
+    "order": 16,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 17,
+  "fields": {
+    "name": "Partenaire 17",
+    "logo": "partners/logo.png",
+    "url": "",
+    "order": 17,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 18,
+  "fields": {
+    "name": "ASI Tech",
+    "logo": "partners/logo-asi-tech.png",
+    "url": "",
+    "order": 18,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 19,
+  "fields": {
+    "name": "Club des CM",
+    "logo": "partners/logo-club-des-cm.png",
+    "url": "",
+    "order": 19,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 20,
+  "fields": {
+    "name": "MOA",
+    "logo": "partners/moa-logo-blanc-02.png",
+    "url": "",
+    "order": 20,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 21,
+  "fields": {
+    "name": "1",
+    "logo": "partners/logo_1.png",
+    "url": "",
+    "order": 21,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 22,
+  "fields": {
+    "name": "Zegriot",
+    "logo": "partners/logo_of_zegriot-removebg-preview.png",
+    "url": "",
+    "order": 22,
+    "is_active": true
+  }
+},
+{
+  "model": "core.partner",
+  "pk": 23,
+  "fields": {
+    "name": "Royal BBQ",
+    "logo": "partners/royal-bbq-logo-transparent-v5.png",
+    "url": "",
+    "order": 23,
+    "is_active": true
+  }
+}
+]

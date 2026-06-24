@@ -1,0 +1,61 @@
+{% load static %}
+<footer class="border-t border-border bg-surface py-16 px-6">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+
+      <!-- Logo + tagline -->
+      <div class="md:col-span-2">
+        <a href="{% url 'home' %}" class="inline-block mb-6">
+          <img src="{% static 'img/logo-white.png' %}" alt="Magik Factory Studio"
+               class="h-24 w-auto drop-shadow-[0_0_14px_rgba(100,63,167,0.35)]">
+        </a>
+        <p class="text-light/50 font-connect leading-relaxed max-w-xs">
+          {{ SITE_TAGLINE }}
+        </p>
+        <div class="flex gap-3 mt-8">
+          {% for s in SOCIALS %}
+          <a href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ s.name }}"
+             class="w-10 h-10 rounded-lg border border-border flex items-center justify-center text-light/50 hover:border-primary hover:text-primary hover:bg-primary/10 transition-all">{{ s.svg|safe }}</a>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div>
+        <h4 class="font-mono text-xs text-light/30 uppercase tracking-widest mb-6">Navigation</h4>
+        <ul class="space-y-3">
+          <li><a href="{% url 'home' %}"      class="text-light/60 hover:text-primary transition-colors font-connect">Accueil</a></li>
+          <li><a href="{% url 'about' %}"     class="text-light/60 hover:text-primary transition-colors font-connect">À propos</a></li>
+          <li><a href="{% url 'services' %}"  class="text-light/60 hover:text-primary transition-colors font-connect">Services</a></li>
+          <li><a href="{% url 'portfolio' %}" class="text-light/60 hover:text-primary transition-colors font-connect">Portfolio</a></li>
+          <li><a href="{% url 'contact' %}"   class="text-light/60 hover:text-primary transition-colors font-connect">Contact</a></li>
+          <li><a href="{% url 'faq' %}"       class="text-light/60 hover:text-primary transition-colors font-connect">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact rapide -->
+      <div>
+        <h4 class="font-mono text-xs text-light/30 uppercase tracking-widest mb-6">Contact</h4>
+        <ul class="space-y-3">
+          <li><a href="mailto:{{ CONTACT_EMAIL }}" class="text-light/60 hover:text-primary transition-colors font-connect text-sm">{{ CONTACT_EMAIL }}</a></li>
+          <li><a href="{{ WHATSAPP_LINK }}" target="_blank" rel="noopener" class="text-light/60 hover:text-primary transition-colors font-connect text-sm">WhatsApp : {{ WHATSAPP_NUMBER }}</a></li>
+          <li><a href="{{ BENTO_LINK }}" target="_blank" rel="noopener" class="text-light/60 hover:text-primary transition-colors font-connect text-sm">Bento Tree →</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-border pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-light/30 font-mono text-xs">
+        © {% now "Y" %} Magik Factory Studio. Tous droits réservés.
+      </p>
+      <a href="https://asitechsolution.com" target="_blank" rel="noopener"
+         class="flex items-center gap-2 text-light/30 hover:text-light/60 font-mono text-xs transition-colors group">
+        <span>Conçu &amp; développé par</span>
+        <img src="{% static 'img/asitech-logo.png' %}" alt="Asitech Solution"
+             class="h-6 w-auto opacity-60 group-hover:opacity-100 transition-opacity">
+        <span class="text-primary">Asitechsolution.com</span>
+      </a>
+    </div>
+  </div>
+</footer>

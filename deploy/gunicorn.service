@@ -1,0 +1,19 @@
+[Unit]
+Description=Gunicorn — Magik Factory Studio
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/justindagba
+Environment="PATH=/var/www/justindagba/venv/bin"
+EnvironmentFile=/var/www/justindagba/.env
+ExecStart=/var/www/justindagba/venv/bin/gunicorn \
+    --workers 3 \
+    --bind unix:/run/gunicorn-magik.sock \
+    magik_factory.wsgi:application
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

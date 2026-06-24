@@ -1,0 +1,266 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Magik Factory Studio — Je donne vie à vos idées{% endblock %}
+
+{% block content %}
+<!-- ===== HERO ===== -->
+<section class="relative min-h-screen flex items-center overflow-hidden bg-black pt-28 pb-16 lg:pt-0 lg:pb-0">
+  <div class="absolute inset-0 pointer-events-none">
+    <div class="blob-1 absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[120px] animate-float"></div>
+    <div class="blob-2 absolute bottom-1/4 right-1/4 w-80 h-80 bg-secondary/15 rounded-full blur-[100px] animate-float" style="animation-delay: 3s;"></div>
+  </div>
+
+  <div class="relative z-10 w-full max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+
+    <!-- Texte -->
+    <div class="text-center lg:text-left order-2 lg:order-1">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/5 text-primary text-xs sm:text-sm font-mono mb-8 animate-fade-in">
+        <span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+        Creative Strategist · Graphiste · Content Creator
+      </div>
+
+      <h1 class="hero-title font-sora font-extrabold text-5xl md:text-7xl lg:text-7xl xl:text-8xl leading-none tracking-tight mb-6">
+        Je donne vie<br>
+        <span class="bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent">à vos idées.</span>
+      </h1>
+
+      <p class="text-light/70 text-lg md:text-xl max-w-2xl mx-auto lg:mx-0 mb-10 font-connect" data-aos="fade-up" data-aos-delay="200">
+        À l'écran comme dans les esprits. J'accompagne les marques, entrepreneurs
+        et créateurs à transformer leurs idées en identités visuelles fortes.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center lg:justify-start justify-center gap-4" data-aos="fade-up" data-aos-delay="300">
+        <a href="{% url 'portfolio' %}"
+           class="group px-8 py-4 bg-primary hover:bg-accent text-white font-semibold rounded-full transition-all duration-300 hover:shadow-[0_0_30px_rgba(100,63,167,0.5)]">
+          Voir mes travaux
+          <span class="ml-2 group-hover:translate-x-1 inline-block transition-transform">→</span>
+        </a>
+        <a href="{% url 'contact' %}"
+           class="px-8 py-4 border border-primary/50 text-primary hover:bg-primary/10 rounded-full transition-all duration-300 font-semibold">
+          Démarrer un projet
+        </a>
+      </div>
+    </div>
+
+    <!-- Photo de Justin -->
+    <div class="order-1 lg:order-2 flex justify-center lg:justify-end" data-aos="fade-left" data-aos-delay="150">
+      <div class="relative">
+        <div class="absolute -inset-6 bg-primary/25 rounded-[2.5rem] blur-3xl"></div>
+        <div class="absolute -inset-1 bg-gradient-to-br from-primary via-accent to-secondary rounded-[2rem] opacity-60"></div>
+        <img src="{% static 'img/justin-hero.jpg' %}" alt="Justin Dagba — The Magik Finger"
+             class="relative w-64 sm:w-80 lg:w-full max-w-md rounded-[1.9rem] object-cover shadow-2xl">
+        <div class="absolute -bottom-4 -left-4 lg:-left-6 bg-black/80 backdrop-blur border border-primary/40 rounded-2xl px-5 py-3 shadow-xl">
+          <div class="font-sora font-extrabold text-lg leading-none">Justin Dagba</div>
+          <div class="font-mono text-primary text-xs mt-1">The Magik Finger ✦</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hidden lg:flex absolute bottom-10 left-1/2 -translate-x-1/2 flex-col items-center gap-2 text-light/30 text-xs">
+    <span class="font-mono">scroll</span>
+    <div class="w-px h-12 bg-gradient-to-b from-primary/50 to-transparent animate-pulse"></div>
+  </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section class="py-24 border-t border-border">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-8 text-center">
+      {% for stat in stats %}
+      <div data-aos="fade-up" data-aos-delay="{{ forloop.counter0 }}00">
+        <div class="font-mono font-bold text-4xl md:text-5xl text-primary counter" data-target="{{ stat.value }}">0</div>
+        <div class="text-light/50 text-sm mt-2 font-connect">{{ stat.label }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="py-24 bg-surface" id="services">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="mb-16" data-aos="fade-right">
+      <span class="text-primary font-mono text-sm tracking-widest uppercase">Ce que je fais</span>
+      <h2 class="font-sora font-extrabold text-4xl md:text-6xl mt-2">Mes Services</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {% for service in services|slice:":4" %}
+      <div class="group relative p-8 rounded-2xl border border-border bg-gradient-card hover:border-primary/50 transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_20px_60px_rgba(100,63,167,0.15)]"
+           data-aos="fade-up" data-aos-delay="{{ forloop.counter0 }}00">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+          <span class="text-primary text-2xl">{{ service.icon|default:"✦" }}</span>
+        </div>
+        <h3 class="font-sora font-bold text-xl mb-3 group-hover:text-primary transition-colors">{{ service.title }}</h3>
+        <p class="text-light/60 font-connect leading-relaxed">{{ service.description }}</p>
+        <div class="absolute bottom-8 right-8 opacity-0 group-hover:opacity-100 transition-opacity">
+          <span class="text-primary text-xl">→</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="text-center mt-12" data-aos="fade-up">
+      <a href="{% url 'services' %}" class="inline-flex items-center gap-2 text-primary font-semibold hover:gap-4 transition-all duration-300">
+        Voir tous les services <span>→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section class="py-24" id="portfolio">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-16" data-aos="fade-up">
+      <div>
+        <span class="text-primary font-mono text-sm tracking-widest uppercase">Mes créations</span>
+        <h2 class="font-sora font-extrabold text-4xl md:text-6xl mt-2">Portfolio</h2>
+      </div>
+      <a href="{% url 'portfolio' %}" class="text-primary font-semibold mt-4 md:mt-0 hover:underline">Voir tout →</a>
+    </div>
+
+    {% if featured_projects %}
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {% for project in featured_projects %}
+      <div class="group relative overflow-hidden rounded-2xl aspect-square bg-surface cursor-pointer"
+           data-aos="zoom-in" data-aos-delay="{{ forloop.counter0 }}00">
+        <img src="{{ project.image.url }}" alt="{{ project.title }}"
+             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span class="text-primary font-mono text-xs uppercase tracking-widest mb-2">{{ project.get_category_display }}</span>
+          <h3 class="font-sora font-bold text-xl text-white">{{ project.title }}</h3>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {% for i in "123456" %}
+      <div class="relative overflow-hidden rounded-2xl aspect-square bg-gradient-card border border-border flex items-center justify-center" data-aos="zoom-in" data-aos-delay="{{ forloop.counter0 }}00">
+        <span class="text-light/20 font-mono text-xs uppercase tracking-widest">Projet à venir</span>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="text-center text-light/30 font-mono text-xs mt-6">Ajoutez vos projets depuis l'administration Django.</p>
+    {% endif %}
+  </div>
+</section>
+
+<!-- ===== PROCESSUS ===== -->
+<section class="py-24 bg-surface">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="mb-16 text-center" data-aos="fade-up">
+      <span class="text-primary font-mono text-sm tracking-widest uppercase">Comment je travaille</span>
+      <h2 class="font-sora font-extrabold text-4xl md:text-6xl mt-2">Mon Processus</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative">
+      <div class="hidden md:block absolute top-10 left-[10%] right-[10%] h-px bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+      {% for step in process_steps %}
+      <div class="flex flex-col items-center text-center" data-aos="fade-up" data-aos-delay="{{ forloop.counter0 }}50">
+        <div class="relative w-20 h-20 rounded-full border-2 border-primary bg-black flex items-center justify-center mb-6 z-10">
+          <span class="font-mono font-bold text-2xl text-primary">{{ forloop.counter }}</span>
+        </div>
+        <h3 class="font-sora font-bold text-lg mb-2">{{ step.title }}</h3>
+        <p class="text-light/60 text-sm font-connect">{{ step.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTENAIRES ===== -->
+{% if partners %}
+<section class="py-24 border-t border-border overflow-hidden">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-14" data-aos="fade-up">
+      <span class="text-primary font-mono text-sm tracking-widest uppercase">Ils me font confiance</span>
+      <h2 class="font-sora font-extrabold text-4xl md:text-6xl mt-2">Partenaires &amp; Clients</h2>
+    </div>
+  </div>
+
+  <div class="relative marquee" data-aos="fade-up">
+    <div class="absolute left-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-r from-black to-transparent pointer-events-none"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-l from-black to-transparent pointer-events-none"></div>
+    <div class="marquee-track flex items-center gap-6">
+      {% for partner in partners %}{% for n in "12" %}
+      <div class="shrink-0 h-28 w-44 rounded-2xl border border-border bg-surface flex items-center justify-center p-6 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 hover:border-primary/50 transition-all duration-300"
+           title="{{ partner.name }}">
+        <img src="{{ partner.logo.url }}" alt="{{ partner.name }}" class="max-h-full max-w-full object-contain" loading="lazy">
+      </div>
+      {% endfor %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ===== TÉMOIGNAGES ===== -->
+{% if testimonials %}
+<section class="py-24" x-data="{ active: 0, count: {{ testimonials|length }} }">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="mb-16 text-center" data-aos="fade-up">
+      <span class="text-primary font-mono text-sm tracking-widest uppercase">Ce qu'ils disent</span>
+      <h2 class="font-sora font-extrabold text-4xl md:text-6xl mt-2">Témoignages</h2>
+    </div>
+
+    <div class="relative" data-aos="fade-up">
+      {% for testimonial in testimonials %}
+      <div x-show="active === {{ forloop.counter0 }}"
+           x-transition:enter="transition ease-out duration-500"
+           x-transition:enter-start="opacity-0 translate-x-8"
+           x-transition:enter-end="opacity-100 translate-x-0"
+           {% if not forloop.first %}x-cloak{% endif %}
+           class="p-10 rounded-2xl border border-border bg-surface text-center">
+        <div class="flex justify-center gap-1 mb-6">
+          {% for i in "12345"|make_list %}
+          <span class="text-xl {% if forloop.counter <= testimonial.rating %}text-primary{% else %}text-border{% endif %}">★</span>
+          {% endfor %}
+        </div>
+        <blockquote class="font-connect text-lg md:text-xl text-light/80 italic leading-relaxed mb-8">"{{ testimonial.content }}"</blockquote>
+        <div class="flex items-center justify-center gap-4">
+          {% if testimonial.avatar %}
+          <img src="{{ testimonial.avatar.url }}" alt="{{ testimonial.client_name }}" class="w-14 h-14 rounded-full object-cover border-2 border-primary">
+          {% else %}
+          <div class="w-14 h-14 rounded-full grid place-items-center bg-primary/15 border-2 border-primary font-sora font-bold text-primary">{{ testimonial.client_name|first }}</div>
+          {% endif %}
+          <div class="text-left">
+            <div class="font-sora font-bold">{{ testimonial.client_name }}</div>
+            <div class="text-light/50 text-sm font-connect">{{ testimonial.client_role }}</div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+
+      <div class="flex justify-center gap-3 mt-8">
+        {% for testimonial in testimonials %}
+        <button @click="active = {{ forloop.counter0 }}" aria-label="Témoignage {{ forloop.counter }}"
+                :class="active === {{ forloop.counter0 }} ? 'bg-primary w-8' : 'bg-border w-3'"
+                class="h-3 rounded-full transition-all duration-300"></button>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ===== CTA FINAL ===== -->
+<section class="py-32 relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[150px]"></div>
+  </div>
+  <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+    <h2 class="font-sora font-extrabold text-5xl md:text-7xl leading-tight mb-8" data-aos="fade-up">
+      Prêt à transformer<br>
+      <span class="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">votre vision ?</span>
+    </h2>
+    <p class="text-light/60 text-xl mb-12 font-connect" data-aos="fade-up" data-aos-delay="100">
+      Chaque grand projet commence par une conversation.
+    </p>
+    <a href="{% url 'contact' %}" data-aos="fade-up" data-aos-delay="200"
+       class="inline-flex items-center gap-3 px-10 py-5 bg-primary text-white font-sora font-bold text-lg rounded-full hover:bg-accent transition-all duration-300 hover:shadow-[0_0_50px_rgba(100,63,167,0.6)] hover:scale-105">
+      Démarrer un projet <span class="text-2xl">✦</span>
+    </a>
+  </div>
+</section>
+{% endblock %}
